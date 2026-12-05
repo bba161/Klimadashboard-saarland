@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:41:53+00:00",
+  "generated_at": "2026-12-05T02:45:13+00:00",
   "sommertag_schwelle_c": 25.0,
   "stations": {
     "00460": {
@@ -942,8 +942,8 @@
         ]
       },
       "letztes_tageswert_datum": "20261203",
-      "status": "ok",
-      "fehler": null
+      "status": "stale",
+      "fehler": "Keine Tageswerte"
     },
     "02331": {
       "name": "Homburg",
@@ -2734,8 +2734,8 @@
         ]
       },
       "letztes_tageswert_datum": "20261203",
-      "status": "ok",
-      "fehler": null
+      "status": "stale",
+      "fehler": "Keine Tageswerte"
     },
     "03625": {
       "name": "Nohfelden-Gonnesweiler",
@@ -3735,8 +3735,8 @@
         ]
       },
       "letztes_tageswert_datum": "20261203",
-      "status": "ok",
-      "fehler": null
+      "status": "stale",
+      "fehler": "Keine Tageswerte"
     },
     "04336": {
       "name": "Saarbrücken-Ensheim",
@@ -3765,11 +3765,6 @@
         }
       },
       "tagesreihe_30d": [
-        {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
         {
           "datum": "20261105",
           "txk": null,
@@ -3916,7 +3911,7 @@
           "rsk": null
         },
         {
-          "datum": "20261204",
+          "datum": "20261205",
           "txk": null,
           "rsk": 0.0
         }
@@ -3924,12 +3919,6 @@
       "referenzband_temperatur": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -4105,6 +4094,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -4112,12 +4107,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -4293,6 +4282,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -4302,12 +4297,6 @@
       "referenzband_niederschlag": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -4483,6 +4472,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -4490,12 +4485,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -4671,6 +4660,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -5497,11 +5492,6 @@
       },
       "tagesreihe_30d": [
         {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
-        {
           "datum": "20261105",
           "txk": null,
           "rsk": null
@@ -5647,7 +5637,7 @@
           "rsk": null
         },
         {
-          "datum": "20261204",
+          "datum": "20261205",
           "txk": null,
           "rsk": 0.0
         }
@@ -5655,12 +5645,6 @@
       "referenzband_temperatur": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -5836,6 +5820,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -5843,12 +5833,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -6024,6 +6008,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -6033,12 +6023,6 @@
       "referenzband_niederschlag": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -6214,6 +6198,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -6221,12 +6211,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -6402,6 +6386,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -6440,11 +6430,6 @@
       },
       "tagesreihe_30d": [
         {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
-        {
           "datum": "20261105",
           "txk": null,
           "rsk": null
@@ -6590,7 +6575,7 @@
           "rsk": null
         },
         {
-          "datum": "20261204",
+          "datum": "20261205",
           "txk": null,
           "rsk": 0.0
         }
@@ -6598,12 +6583,6 @@
       "referenzband_temperatur": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -6779,6 +6758,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -6786,12 +6771,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -6967,6 +6946,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -6976,12 +6961,6 @@
       "referenzband_niederschlag": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -7157,6 +7136,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -7164,12 +7149,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -7345,6 +7324,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -7383,11 +7368,6 @@
       },
       "tagesreihe_30d": [
         {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
-        {
           "datum": "20261105",
           "txk": null,
           "rsk": null
@@ -7533,7 +7513,7 @@
           "rsk": null
         },
         {
-          "datum": "20261204",
+          "datum": "20261205",
           "txk": null,
           "rsk": 0.0
         }
@@ -7541,12 +7521,6 @@
       "referenzband_temperatur": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -7722,6 +7696,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -7729,12 +7709,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -7910,6 +7884,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -7919,12 +7899,6 @@
       "referenzband_niederschlag": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "kum_mean": null,
-            "kum_p10": null,
-            "kum_p90": null
-          },
-          {
             "tag": "11-05",
             "kum_mean": null,
             "kum_p10": null,
@@ -8100,6 +8074,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": null,
+            "kum_p10": null,
+            "kum_p90": null
+          },
+          {
+            "tag": "12-05",
             "kum_mean": null,
             "kum_p10": null,
             "kum_p90": null
@@ -8107,12 +8087,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -8288,6 +8262,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
