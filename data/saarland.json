@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:45:13+00:00",
+  "generated_at": "2026-12-05T14:15:54+00:00",
   "sommertag_schwelle_c": 25.0,
   "stations": {
     "00460": {
@@ -12,8 +12,8 @@
       "tageshoechstwert_heute_c": null,
       "niederschlag_letzte_30_tage_mm": null,
       "aktuelle_temperatur": {
-        "wert": 4.2,
-        "zeitpunkt": "2026120323"
+        "wert": 1.4,
+        "zeitpunkt": "2026120423"
       },
       "hourly_temp_distance_km": 0.0,
       "referenzperioden": {
@@ -29,11 +29,6 @@
         }
       },
       "tagesreihe_30d": [
-        {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
         {
           "datum": "20261105",
           "txk": null,
@@ -182,17 +177,16 @@
         {
           "datum": "20261204",
           "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261205",
+          "txk": null,
           "rsk": 0.0
         }
       ],
       "referenzband_temperatur": {
         "1961-1990": [
-          {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
           {
             "tag": "11-05",
             "mean": null,
@@ -369,6 +363,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -376,12 +376,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
             "tag": "11-05",
             "mean": null,
             "p10": null,
@@ -557,6 +551,12 @@
           },
           {
             "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
             "mean": null,
             "p10": null,
             "p90": null
@@ -566,12 +566,6 @@
       "referenzband_niederschlag": {
         "1961-1990": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -747,6 +741,12 @@
           },
           {
             "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
@@ -754,12 +754,6 @@
         ],
         "1991-2020": [
           {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
             "tag": "11-05",
             "kum_mean": 0.0,
             "kum_p10": 0.0,
@@ -938,12 +932,18 @@
             "kum_mean": 0.0,
             "kum_p10": 0.0,
             "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
           }
         ]
       },
-      "letztes_tageswert_datum": "20261203",
-      "status": "stale",
-      "fehler": "Keine Tageswerte"
+      "letztes_tageswert_datum": "20261204",
+      "status": "ok",
+      "fehler": null
     },
     "02331": {
       "name": "Homburg",
@@ -1804,8 +1804,8 @@
       "tageshoechstwert_heute_c": null,
       "niederschlag_letzte_30_tage_mm": null,
       "aktuelle_temperatur": {
-        "wert": 4.7,
-        "zeitpunkt": "2026120323"
+        "wert": 2.8,
+        "zeitpunkt": "2026120423"
       },
       "hourly_temp_distance_km": 0.0,
       "referenzperioden": {
@@ -1821,11 +1821,6 @@
         }
       },
       "tagesreihe_30d": [
-        {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
         {
           "datum": "20261105",
           "txk": null,
@@ -1973,1940 +1968,6 @@
         },
         {
           "datum": "20261204",
-          "txk": null,
-          "rsk": 0.0
-        }
-      ],
-      "referenzband_temperatur": {
-        "1961-1990": [
-          {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-05",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-06",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-07",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-08",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-09",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-10",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-11",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-12",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-13",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-14",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-15",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-16",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-17",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-18",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-19",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-20",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-21",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-22",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-23",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-24",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-25",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-26",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-27",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-28",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-29",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-30",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-01",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-02",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-03",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          }
-        ],
-        "1991-2020": [
-          {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-05",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-06",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-07",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-08",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-09",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-10",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-11",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-12",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-13",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-14",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-15",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-16",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-17",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-18",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-19",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-20",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-21",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-22",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-23",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-24",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-25",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-26",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-27",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-28",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-29",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-30",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-01",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-02",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-03",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          }
-        ]
-      },
-      "referenzband_niederschlag": {
-        "1961-1990": [
-          {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-05",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-06",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-07",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-08",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-09",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-10",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-11",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-12",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-13",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-14",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-15",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-16",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-17",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-18",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-19",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-20",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-21",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-22",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-23",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-24",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-25",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-26",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-27",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-28",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-29",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-30",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-01",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-02",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-03",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          }
-        ],
-        "1991-2020": [
-          {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-05",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-06",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-07",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-08",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-09",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-10",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-11",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-12",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-13",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-14",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-15",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-16",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-17",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-18",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-19",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-20",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-21",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-22",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-23",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-24",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-25",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-26",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-27",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-28",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-29",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-30",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-01",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-02",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-03",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          }
-        ]
-      },
-      "letztes_tageswert_datum": "20261203",
-      "status": "stale",
-      "fehler": "Keine Tageswerte"
-    },
-    "03625": {
-      "name": "Nohfelden-Gonnesweiler",
-      "lat": 49.578,
-      "lon": 7.083,
-      "hoehe_m": 226,
-      "sommertage_pro_jahr": {
-        "2000": 19,
-        "2001": 15,
-        "2002": 11,
-        "2003": 46,
-        "2004": 17,
-        "2005": 16,
-        "2006": 20,
-        "2007": 24,
-        "2008": 26,
-        "2009": 33,
-        "2010": 21,
-        "2011": 24,
-        "2012": 28,
-        "2013": 31,
-        "2014": 24,
-        "2015": 25,
-        "2016": 43,
-        "2017": 21,
-        "2018": 36,
-        "2019": 34,
-        "2020": 29,
-        "2021": 28,
-        "2022": 46,
-        "2023": 48,
-        "2024": 26,
-        "2025": 31,
-        "2026": 39
-      },
-      "sommertage_laufendes_jahr": 6,
-      "tageshoechstwert_heute_c": 25.2,
-      "niederschlag_letzte_30_tage_mm": 38.0,
-      "aktuelle_temperatur": {
-        "wert": 21.1,
-        "zeitpunkt": "2026063012"
-      },
-      "hourly_temp_distance_km": 10.5,
-      "referenzperioden": {
-        "1961-1990": {
-          "sommertage_mittel": 15.5,
-          "niederschlag_jahresmittel_mm": 880.7,
-          "jahre_verfuegbar": 30
-        },
-        "1991-2020": {
-          "sommertage_mittel": 33.4,
-          "niederschlag_jahresmittel_mm": 762.1,
-          "jahre_verfuegbar": 30
-        }
-      },
-      "letztes_tageswert_datum": "20260629",
-      "status": "ok",
-      "fehler": null
-    },
-    "03904": {
-      "name": "Perl-Nennig",
-      "lat": 49.5354,
-      "lon": 6.3789,
-      "hoehe_m": 152.0,
-      "sommertage_pro_jahr": {},
-      "sommertage_laufendes_jahr": 0,
-      "tageshoechstwert_heute_c": null,
-      "niederschlag_letzte_30_tage_mm": null,
-      "aktuelle_temperatur": {
-        "wert": 6.5,
-        "zeitpunkt": "2026120323"
-      },
-      "hourly_temp_distance_km": 0.0,
-      "referenzperioden": {
-        "1961-1990": {
-          "sommertage_mittel": null,
-          "niederschlag_jahresmittel_mm": null,
-          "jahre_verfuegbar": 0
-        },
-        "1991-2020": {
-          "sommertage_mittel": null,
-          "niederschlag_jahresmittel_mm": null,
-          "jahre_verfuegbar": 0
-        }
-      },
-      "tagesreihe_30d": [
-        {
-          "datum": "20261104",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261105",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261106",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261107",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261108",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261109",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261110",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261111",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261112",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261113",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261114",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261115",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261116",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261117",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261118",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261119",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261120",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261121",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261122",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261123",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261124",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261125",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261126",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261127",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261128",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261129",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261130",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261201",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261202",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261203",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261204",
-          "txk": null,
-          "rsk": 0.0
-        }
-      ],
-      "referenzband_temperatur": {
-        "1961-1990": [
-          {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-05",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-06",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-07",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-08",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-09",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-10",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-11",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-12",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-13",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-14",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-15",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-16",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-17",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-18",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-19",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-20",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-21",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-22",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-23",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-24",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-25",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-26",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-27",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-28",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-29",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-30",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-01",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-02",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-03",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          }
-        ],
-        "1991-2020": [
-          {
-            "tag": "11-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-05",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-06",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-07",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-08",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-09",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-10",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-11",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-12",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-13",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-14",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-15",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-16",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-17",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-18",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-19",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-20",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-21",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-22",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-23",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-24",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-25",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-26",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-27",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-28",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-29",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "11-30",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-01",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-02",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-03",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          },
-          {
-            "tag": "12-04",
-            "mean": null,
-            "p10": null,
-            "p90": null
-          }
-        ]
-      },
-      "referenzband_niederschlag": {
-        "1961-1990": [
-          {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-05",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-06",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-07",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-08",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-09",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-10",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-11",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-12",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-13",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-14",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-15",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-16",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-17",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-18",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-19",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-20",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-21",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-22",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-23",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-24",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-25",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-26",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-27",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-28",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-29",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-30",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-01",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-02",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-03",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          }
-        ],
-        "1991-2020": [
-          {
-            "tag": "11-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-05",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-06",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-07",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-08",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-09",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-10",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-11",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-12",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-13",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-14",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-15",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-16",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-17",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-18",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-19",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-20",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-21",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-22",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-23",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-24",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-25",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-26",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-27",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-28",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-29",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "11-30",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-01",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-02",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-03",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          },
-          {
-            "tag": "12-04",
-            "kum_mean": 0.0,
-            "kum_p10": 0.0,
-            "kum_p90": 0.0
-          }
-        ]
-      },
-      "letztes_tageswert_datum": "20261203",
-      "status": "stale",
-      "fehler": "Keine Tageswerte"
-    },
-    "04336": {
-      "name": "Saarbrücken-Ensheim",
-      "lat": 49.2128,
-      "lon": 7.1077,
-      "hoehe_m": 319.0,
-      "sommertage_pro_jahr": {},
-      "sommertage_laufendes_jahr": 0,
-      "tageshoechstwert_heute_c": null,
-      "niederschlag_letzte_30_tage_mm": null,
-      "aktuelle_temperatur": {
-        "wert": 3.7,
-        "zeitpunkt": "2026120323"
-      },
-      "hourly_temp_distance_km": 0.0,
-      "referenzperioden": {
-        "1961-1990": {
-          "sommertage_mittel": null,
-          "niederschlag_jahresmittel_mm": null,
-          "jahre_verfuegbar": 0
-        },
-        "1991-2020": {
-          "sommertage_mittel": null,
-          "niederschlag_jahresmittel_mm": null,
-          "jahre_verfuegbar": 0
-        }
-      },
-      "tagesreihe_30d": [
-        {
-          "datum": "20261105",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261106",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261107",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261108",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261109",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261110",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261111",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261112",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261113",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261114",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261115",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261116",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261117",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261118",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261119",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261120",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261121",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261122",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261123",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261124",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261125",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261126",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261127",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261128",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261129",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261130",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261201",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261202",
-          "txk": null,
-          "rsk": null
-        },
-        {
-          "datum": "20261203",
           "txk": null,
           "rsk": null
         },
@@ -4672,7 +2733,1951 @@
           }
         ]
       },
-      "letztes_tageswert_datum": "20261203",
+      "letztes_tageswert_datum": "20261204",
+      "status": "ok",
+      "fehler": null
+    },
+    "03625": {
+      "name": "Nohfelden-Gonnesweiler",
+      "lat": 49.578,
+      "lon": 7.083,
+      "hoehe_m": 226,
+      "sommertage_pro_jahr": {
+        "2000": 19,
+        "2001": 15,
+        "2002": 11,
+        "2003": 46,
+        "2004": 17,
+        "2005": 16,
+        "2006": 20,
+        "2007": 24,
+        "2008": 26,
+        "2009": 33,
+        "2010": 21,
+        "2011": 24,
+        "2012": 28,
+        "2013": 31,
+        "2014": 24,
+        "2015": 25,
+        "2016": 43,
+        "2017": 21,
+        "2018": 36,
+        "2019": 34,
+        "2020": 29,
+        "2021": 28,
+        "2022": 46,
+        "2023": 48,
+        "2024": 26,
+        "2025": 31,
+        "2026": 39
+      },
+      "sommertage_laufendes_jahr": 6,
+      "tageshoechstwert_heute_c": 25.2,
+      "niederschlag_letzte_30_tage_mm": 38.0,
+      "aktuelle_temperatur": {
+        "wert": 21.1,
+        "zeitpunkt": "2026063012"
+      },
+      "hourly_temp_distance_km": 10.5,
+      "referenzperioden": {
+        "1961-1990": {
+          "sommertage_mittel": 15.5,
+          "niederschlag_jahresmittel_mm": 880.7,
+          "jahre_verfuegbar": 30
+        },
+        "1991-2020": {
+          "sommertage_mittel": 33.4,
+          "niederschlag_jahresmittel_mm": 762.1,
+          "jahre_verfuegbar": 30
+        }
+      },
+      "letztes_tageswert_datum": "20260629",
+      "status": "ok",
+      "fehler": null
+    },
+    "03904": {
+      "name": "Perl-Nennig",
+      "lat": 49.5354,
+      "lon": 6.3789,
+      "hoehe_m": 152.0,
+      "sommertage_pro_jahr": {},
+      "sommertage_laufendes_jahr": 0,
+      "tageshoechstwert_heute_c": null,
+      "niederschlag_letzte_30_tage_mm": null,
+      "aktuelle_temperatur": {
+        "wert": 4.1,
+        "zeitpunkt": "2026120423"
+      },
+      "hourly_temp_distance_km": 0.0,
+      "referenzperioden": {
+        "1961-1990": {
+          "sommertage_mittel": null,
+          "niederschlag_jahresmittel_mm": null,
+          "jahre_verfuegbar": 0
+        },
+        "1991-2020": {
+          "sommertage_mittel": null,
+          "niederschlag_jahresmittel_mm": null,
+          "jahre_verfuegbar": 0
+        }
+      },
+      "tagesreihe_30d": [
+        {
+          "datum": "20261105",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261106",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261107",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261108",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261109",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261110",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261111",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261112",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261113",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261114",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261115",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261116",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261117",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261118",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261119",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261120",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261121",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261122",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261123",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261124",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261125",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261126",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261127",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261128",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261129",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261130",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261201",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261202",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261203",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261204",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261205",
+          "txk": null,
+          "rsk": 0.0
+        }
+      ],
+      "referenzband_temperatur": {
+        "1961-1990": [
+          {
+            "tag": "11-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-06",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-07",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-08",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-09",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-10",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-11",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-12",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-13",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-14",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-15",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-16",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-17",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-18",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-19",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-20",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-21",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-22",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-23",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-24",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-25",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-26",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-27",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-28",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-29",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-30",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-01",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-02",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-03",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          }
+        ],
+        "1991-2020": [
+          {
+            "tag": "11-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-06",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-07",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-08",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-09",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-10",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-11",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-12",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-13",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-14",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-15",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-16",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-17",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-18",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-19",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-20",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-21",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-22",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-23",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-24",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-25",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-26",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-27",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-28",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-29",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-30",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-01",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-02",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-03",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          }
+        ]
+      },
+      "referenzband_niederschlag": {
+        "1961-1990": [
+          {
+            "tag": "11-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-06",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-07",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-08",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-09",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-10",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-11",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-12",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-13",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-14",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-15",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-16",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-17",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-18",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-19",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-20",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-21",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-22",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-23",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-24",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-25",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-26",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-27",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-28",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-29",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-30",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-01",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-02",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-03",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          }
+        ],
+        "1991-2020": [
+          {
+            "tag": "11-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-06",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-07",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-08",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-09",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-10",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-11",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-12",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-13",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-14",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-15",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-16",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-17",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-18",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-19",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-20",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-21",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-22",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-23",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-24",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-25",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-26",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-27",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-28",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-29",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-30",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-01",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-02",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-03",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          }
+        ]
+      },
+      "letztes_tageswert_datum": "20261204",
+      "status": "ok",
+      "fehler": null
+    },
+    "04336": {
+      "name": "Saarbrücken-Ensheim",
+      "lat": 49.2128,
+      "lon": 7.1077,
+      "hoehe_m": 319.0,
+      "sommertage_pro_jahr": {},
+      "sommertage_laufendes_jahr": 0,
+      "tageshoechstwert_heute_c": null,
+      "niederschlag_letzte_30_tage_mm": null,
+      "aktuelle_temperatur": {
+        "wert": 1.7,
+        "zeitpunkt": "2026120423"
+      },
+      "hourly_temp_distance_km": 0.0,
+      "referenzperioden": {
+        "1961-1990": {
+          "sommertage_mittel": null,
+          "niederschlag_jahresmittel_mm": null,
+          "jahre_verfuegbar": 0
+        },
+        "1991-2020": {
+          "sommertage_mittel": null,
+          "niederschlag_jahresmittel_mm": null,
+          "jahre_verfuegbar": 0
+        }
+      },
+      "tagesreihe_30d": [
+        {
+          "datum": "20261105",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261106",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261107",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261108",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261109",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261110",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261111",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261112",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261113",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261114",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261115",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261116",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261117",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261118",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261119",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261120",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261121",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261122",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261123",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261124",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261125",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261126",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261127",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261128",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261129",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261130",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261201",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261202",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261203",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261204",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261205",
+          "txk": null,
+          "rsk": 0.0
+        }
+      ],
+      "referenzband_temperatur": {
+        "1961-1990": [
+          {
+            "tag": "11-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-06",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-07",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-08",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-09",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-10",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-11",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-12",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-13",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-14",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-15",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-16",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-17",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-18",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-19",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-20",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-21",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-22",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-23",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-24",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-25",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-26",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-27",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-28",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-29",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-30",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-01",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-02",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-03",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          }
+        ],
+        "1991-2020": [
+          {
+            "tag": "11-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-06",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-07",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-08",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-09",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-10",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-11",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-12",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-13",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-14",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-15",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-16",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-17",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-18",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-19",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-20",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-21",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-22",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-23",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-24",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-25",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-26",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-27",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-28",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-29",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "11-30",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-01",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-02",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-03",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-04",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          },
+          {
+            "tag": "12-05",
+            "mean": null,
+            "p10": null,
+            "p90": null
+          }
+        ]
+      },
+      "referenzband_niederschlag": {
+        "1961-1990": [
+          {
+            "tag": "11-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-06",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-07",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-08",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-09",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-10",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-11",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-12",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-13",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-14",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-15",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-16",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-17",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-18",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-19",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-20",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-21",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-22",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-23",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-24",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-25",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-26",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-27",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-28",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-29",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-30",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-01",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-02",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-03",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          }
+        ],
+        "1991-2020": [
+          {
+            "tag": "11-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-06",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-07",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-08",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-09",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-10",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-11",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-12",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-13",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-14",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-15",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-16",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-17",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-18",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-19",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-20",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-21",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-22",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-23",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-24",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-25",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-26",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-27",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-28",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-29",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "11-30",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-01",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-02",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-03",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-04",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          },
+          {
+            "tag": "12-05",
+            "kum_mean": 0.0,
+            "kum_p10": 0.0,
+            "kum_p90": 0.0
+          }
+        ]
+      },
+      "letztes_tageswert_datum": "20261204",
       "status": "ok",
       "fehler": null
     },
@@ -5474,8 +5479,8 @@
       "tageshoechstwert_heute_c": null,
       "niederschlag_letzte_30_tage_mm": null,
       "aktuelle_temperatur": {
-        "wert": 3.5,
-        "zeitpunkt": "2026120323"
+        "wert": 1.3,
+        "zeitpunkt": "2026120423"
       },
       "hourly_temp_distance_km": 0.0,
       "referenzperioden": {
@@ -5633,6 +5638,11 @@
         },
         {
           "datum": "20261203",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261204",
           "txk": null,
           "rsk": null
         },
@@ -6398,7 +6408,7 @@
           }
         ]
       },
-      "letztes_tageswert_datum": "20261203",
+      "letztes_tageswert_datum": "20261204",
       "status": "ok",
       "fehler": null
     },
@@ -6412,8 +6422,8 @@
       "tageshoechstwert_heute_c": null,
       "niederschlag_letzte_30_tage_mm": null,
       "aktuelle_temperatur": {
-        "wert": 4.3,
-        "zeitpunkt": "2026120323"
+        "wert": 2.3,
+        "zeitpunkt": "2026120423"
       },
       "hourly_temp_distance_km": 0.0,
       "referenzperioden": {
@@ -6571,6 +6581,11 @@
         },
         {
           "datum": "20261203",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261204",
           "txk": null,
           "rsk": null
         },
@@ -7336,7 +7351,7 @@
           }
         ]
       },
-      "letztes_tageswert_datum": "20261203",
+      "letztes_tageswert_datum": "20261204",
       "status": "ok",
       "fehler": null
     },
@@ -7350,8 +7365,8 @@
       "tageshoechstwert_heute_c": null,
       "niederschlag_letzte_30_tage_mm": null,
       "aktuelle_temperatur": {
-        "wert": 5.5,
-        "zeitpunkt": "2026120323"
+        "wert": 3.5,
+        "zeitpunkt": "2026120423"
       },
       "hourly_temp_distance_km": 0.0,
       "referenzperioden": {
@@ -7509,6 +7524,11 @@
         },
         {
           "datum": "20261203",
+          "txk": null,
+          "rsk": null
+        },
+        {
+          "datum": "20261204",
           "txk": null,
           "rsk": null
         },
@@ -8274,7 +8294,7 @@
           }
         ]
       },
-      "letztes_tageswert_datum": "20261203",
+      "letztes_tageswert_datum": "20261204",
       "status": "ok",
       "fehler": null
     }
